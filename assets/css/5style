@@ -1,0 +1,37 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+
+.box{
+    width:100px;
+    height:150px;
+    background-color: chartreuse;
+    margin:35px;
+}
+
+@media (max-width:1200px){
+    .box{
+        background-color: blue;
+        height:300px;
+        width:300px;
+        border-radius: 50%;
+    }
+}
+
+@media(max-width:900px){
+    .box{
+        background-color: rgba(144, 30, 210, 0.795);
+       
+        
+    }
+}
+@media(max-width:600px){
+    .box{
+        background-color: rgb(255, 145, 0);
+        height:300px;
+        width:300px;
+        border-radius: 50%;
+    }
+}
